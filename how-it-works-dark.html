@@ -1,0 +1,331 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+<meta name="robots" content="noindex">
+<script>(function(){var s;try{s=localStorage.getItem('theme')}catch(e){}if(s&&s!=='dark')location.replace('how-it-works.html'+location.hash)})()</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How It Works (Dark) — ClearLine</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'deep-teal': '#5EC2B7', 'warm-amber': '#F2A541', 'soft-cream': '#0F1B1C', 'teal-accent': '#5EC2B7',
+            'primary': '#134E4A', 'on-primary': '#EAF2F1', 'primary-deep': '#0B2E2B', 'primary-muted': '#5EC2B7', 'primary-tint': '#1C3537',
+            'accent': '#F2A541', 'on-accent': '#0F1B1C', 'accent-hover': '#E79B38', 'accent-soft': '#2D2518',
+            'surface': '#0F1B1C', 'on-surface': '#EAF2F1', 'on-surface-variant': '#B8CECC',
+            'surface-bright': '#172829', 'surface-container-low': '#132223', 'surface-container': '#1C3032',
+            'outline': '#4D6B6D', 'outline-variant': '#2A4244', 'error': '#F2B8B5', 'on-error': '#0F1B1C',
+          },
+          borderRadius: { 'sm': '6px', 'DEFAULT': '10px', 'md': '12px', 'lg': '16px', 'xl': '24px', 'full': '9999px' },
+          spacing: { 'gutter-xs': '4px', 'gutter-sm': '8px', 'gutter-md': '16px', 'gutter-lg': '24px', 'gutter-xl': '32px', 'section-sm': '48px', 'section-lg': '80px', 'page-margin': '24px' },
+          fontFamily: { 'display': ['"Red Hat Text"', 'sans-serif'], 'headline': ['"Red Hat Text"', 'sans-serif'], 'title': ['"Instrument Sans"', 'sans-serif'], 'body': ['"Instrument Sans"', 'sans-serif'], 'label': ['"Instrument Sans"', 'sans-serif'], 'mono': ['"Red Hat Mono"', 'monospace'] },
+          fontSize: {
+            'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'headline-lg': ['38px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-lg': ['19px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-md': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['19px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+            'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+            'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+            'mono-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+          },
+          transitionDuration: { 'state-change': '180ms', 'surface-enter': '240ms', 'accordion-toggle': '220ms' },
+          transitionDelay: { 'state-change': '0ms', 'surface-enter': '0ms', 'accordion-toggle': '0ms' },
+          transitionTimingFunction: { 'state-change': 'ease-out', 'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)', 'accordion-toggle': 'ease-in-out' },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent-soft selection:text-on-surface">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER (Shared Shell) -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-3 lg:gap-6">
+        <a href="index-dark.html" class="inline-flex items-center gap-2.5 sm:gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md shrink-0">
+          <span class="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-primary text-on-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3 12h2.5l2-5.5 3 11 3-9 2.5 5.5 2-2h3" stroke="#F2A541" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface tracking-tight">ClearLine</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-5 xl:gap-6">
+          <a href="index-dark.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Home</a>
+          <a href="services-dark.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Services</a>
+          <a href="how-it-works-dark.html" aria-current="page" data-design-text-token="label-md" class="font-label text-label-md text-teal-accent font-semibold underline decoration-accent decoration-2 underline-offset-8">How It Works</a>
+          <a href="pricing-dark.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Pricing</a>
+          <a href="industries-dark.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Industries</a>
+          <a href="about-dark.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">About</a>
+          <a href="faq-dark.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">FAQ</a>
+          <a href="contact-dark.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <a href="contact-dark.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-accent text-on-accent hover:bg-accent-hover px-4 sm:px-5 py-2 sm:py-2.5 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Book a call</span>
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant text-on-surface hover:bg-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="lg:hidden border-t border-outline-variant/60 bg-surface-bright px-6 py-4 flex flex-col gap-3" hidden>
+        <a href="index-dark.html" class="font-label text-label-lg text-on-surface py-1">Home</a>
+        <a href="services-dark.html" class="font-label text-label-lg text-on-surface py-1">Services</a>
+        <a href="how-it-works-dark.html" aria-current="page" class="font-label text-label-lg text-teal-accent font-semibold border-l-2 border-accent pl-3 py-1">How It Works</a>
+        <a href="pricing-dark.html" class="font-label text-label-lg text-on-surface py-1">Pricing</a>
+        <a href="industries-dark.html" class="font-label text-label-lg text-on-surface py-1">Industries</a>
+        <a href="about-dark.html" class="font-label text-label-lg text-on-surface py-1">About</a>
+        <a href="faq-dark.html" class="font-label text-label-lg text-on-surface py-1">FAQ</a>
+        <a href="contact-dark.html" class="font-label text-label-lg text-on-surface py-1">Contact</a>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- HERO -->
+      <section class="max-w-7xl mx-auto px-6 py-12 md:py-20">
+        <div class="max-w-3xl flex flex-col gap-6">
+          <div class="inline-flex items-center gap-2.5 self-start rounded-full bg-primary-tint border border-outline-variant px-4 py-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-accent"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Dial → Qualify → Deal</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+            From raw county records to booked seller appointments in 5 days.
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">
+            No weeks of setup or messy spreadsheet handoffs. We configure your multi-line dialer, calibrate your caller on your target county lists, test your CRM webhook, and start dialing in five business days.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-1">
+            <a href="contact-dark.html" class="inline-flex items-center justify-center rounded-full bg-accent text-on-accent hover:bg-accent-hover px-6 py-3 font-label text-label-lg transition-colors duration-state-change">
+              Book your launch call
+            </a>
+            <a href="services-dark.html" class="inline-flex items-center justify-center rounded-full border-2 border-teal-accent text-teal-accent hover:bg-primary-tint px-6 py-3 font-label text-label-lg transition-colors duration-state-change">
+              Explore all services
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOUND-WAVE DIVIDER -->
+      <div class="max-w-7xl mx-auto px-6" aria-hidden="true">
+        <svg class="w-full h-8" viewBox="0 0 1200 32" fill="none" preserveAspectRatio="none">
+          <path d="M0 16 H460 L472 6 L484 26 L496 10 L508 22 L520 16 H560 L570 4 L580 28 L590 8 L600 24 L610 12 L620 20 L630 16 H680 L692 9 L704 23 L716 16 H1200" stroke="#5EC2B7" stroke-opacity="0.28" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M560 16 L570 4 L580 28 L590 8 L600 24 L610 12 L620 20 L630 16" stroke="#F2A541" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+
+      <!-- 3-STAGE WORKFLOW -->
+      <section class="max-w-7xl mx-auto px-6 py-16 md:py-20">
+        <div class="max-w-2xl mb-12 flex flex-col gap-3">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+            Three stages from first ring to signed contract.
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+            Every conversation follows a calm, repeatable cadence designed to surface real motivation.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="rounded-xl bg-surface-bright border border-outline-variant p-6 md:p-8 flex flex-col gap-4 shadow-sm">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center rounded-full bg-primary-tint border border-outline-variant px-3 py-1 font-mono text-label-sm text-teal-accent">Stage 1</span>
+              <span class="material-symbols-outlined text-teal-accent">call</span>
+            </div>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Dial</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Your dedicated caller launches into DNC-scrubbed county lists using a 10-line cloud dialer with rotating local area-code presence so sellers pick up.
+            </p>
+            <div class="mt-auto pt-4 border-t border-outline-variant/60 font-mono text-label-sm text-on-surface-variant">
+              Avg. 250–350 live conversations / week
+            </div>
+          </article>
+
+          <article class="rounded-xl bg-surface-bright border border-outline-variant p-6 md:p-8 flex flex-col gap-4 shadow-sm">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center rounded-full bg-accent-soft border border-accent/40 px-3 py-1 font-mono text-label-sm text-on-surface">Stage 2</span>
+              <span class="material-symbols-outlined text-teal-accent">record_voice_over</span>
+            </div>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Qualify</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              In a natural, unhurried conversation, the caller confirms property condition, timeline to sell, underlying motivation, and realistic price expectations.
+            </p>
+            <div class="mt-auto pt-4 border-t border-outline-variant/60 font-mono text-label-sm text-on-surface-variant">
+              100% scored against 4-pillar rubric
+            </div>
+          </article>
+
+          <article class="rounded-xl bg-primary text-on-primary p-6 md:p-8 flex flex-col gap-4 shadow-sm">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center rounded-full bg-accent px-3 py-1 font-mono text-label-sm text-on-accent">Stage 3</span>
+              <span class="material-symbols-outlined text-accent">handshake</span>
+            </div>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-primary">Deal</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/85">
+              Qualified leads land in your CRM with the full audio recording attached, or transfer live to your acquisitions desk to lock up the contract.
+            </p>
+            <div class="mt-auto pt-4 border-t border-on-primary/20 font-mono text-label-sm text-accent">
+              Instant webhook + audio link
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5-DAY LAUNCH TIMELINE -->
+      <section class="bg-primary text-on-primary py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="max-w-2xl mb-12 flex flex-col gap-3">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-primary text-balance">
+              Your 5-day onboarding timeline.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-primary/80 text-pretty">
+              Every step is handled by our Austin operations team so you don&#39;t spend your week managing dialer settings.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div class="rounded-xl bg-primary-deep border border-on-primary/15 p-6 flex flex-col gap-3">
+              <span class="font-mono text-label-md text-accent">Day 1</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary">Market &amp; CRM kickoff</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/80">We map your target counties, confirm your buy box, and test your Podio, GoHighLevel, or REsimpli webhook.</p>
+            </div>
+            <div class="rounded-xl bg-primary-deep border border-on-primary/15 p-6 flex flex-col gap-3">
+              <span class="font-mono text-label-md text-accent">Day 2</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary">Data &amp; dialer setup</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/80">Lists are skip-traced, scrubbed against DNC/litigator lists, and loaded with local area-code caller IDs.</p>
+            </div>
+            <div class="rounded-xl bg-primary-deep border border-on-primary/15 p-6 flex flex-col gap-3">
+              <span class="font-mono text-label-md text-accent">Day 3–4</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary">Caller calibration</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/80">Your dedicated caller practices your market&#39;s local neighborhoods, comps framing, and live transfer flow.</p>
+            </div>
+            <div class="rounded-xl bg-primary-deep border border-on-primary/15 p-6 flex flex-col gap-3">
+              <span class="font-mono text-label-md text-accent">Day 5</span>
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary">Live dialing &amp; QA</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/80">Full-time dialing begins with daily US coach audits and same-day CRM lead delivery.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="max-w-7xl mx-auto px-6 py-16 md:py-20">
+        <div class="rounded-xl bg-surface-bright border border-outline-variant p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 shadow-sm">
+          <div class="max-w-xl flex flex-col gap-2">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Ready to launch in 5 business days?</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Pick a time on our calendar to review your target counties and hear live caller recordings.</p>
+          </div>
+          <a href="contact-dark.html" class="inline-flex items-center justify-center rounded-full bg-accent text-on-accent hover:bg-accent-hover px-6 py-3 font-label text-label-lg shrink-0 transition-colors duration-state-change">
+            Book a strategy call
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER (Shared Shell) -->
+    <footer id="contact" class="bg-primary text-on-primary border-t border-on-primary/15">
+      <div class="max-w-7xl mx-auto px-6 py-14">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-on-primary/20">
+          <div class="md:col-span-4 flex flex-col gap-4">
+            <div class="inline-flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-primary-deep border border-accent/50">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M3 12h2.5l2-5.5 3 11 3-9 2.5 5.5 2-2h3" stroke="#F2A541" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </span>
+              <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-primary">ClearLine</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/80 max-w-sm">
+              Dedicated cold callers, skip-traced seller lists, and acquisition closers for US real estate wholesalers and investors.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-3">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-accent">Pages</h3>
+            <div class="grid grid-cols-2 gap-x-4 gap-y-2">
+              <a href="index-dark.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">Home</a>
+              <a href="services-dark.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">Services</a>
+              <a href="how-it-works-dark.html" class="font-label text-label-md text-accent font-semibold">How It Works</a>
+              <a href="pricing-dark.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">Pricing</a>
+              <a href="industries-dark.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">Industries</a>
+              <a href="about-dark.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">About</a>
+              <a href="faq-dark.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">FAQ</a>
+              <a href="contact-dark.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">Contact</a>
+            </div>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-3">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-accent">Contact</h3>
+            <a href="mailto:hello@clearlinedial.com" class="font-body text-body-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">hello@clearlinedial.com</a>
+            <a href="tel:+15125550194" class="font-mono text-mono-md text-on-primary/90 hover:text-accent transition-colors duration-state-change tabular-nums">(512) 555-0194</a>
+            <span class="font-body text-body-md text-on-primary/75">Austin, TX • Mon–Fri 8am–7pm CT</span>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-3">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-accent">Connect</h3>
+            <div class="flex items-center gap-4">
+              <a href="#top" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change">LinkedIn</a>
+              <a href="#top" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change">YouTube</a>
+              <a href="#top" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change">X</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p class="font-label text-label-md text-on-primary/75">© 2026 ClearLine Outbound LLC. All rights reserved.</p>
+          <nav aria-label="Legal" class="flex flex-wrap items-center gap-6">
+            <a href="#top" class="font-label text-label-md text-on-primary/85 hover:text-accent transition-colors duration-state-change">Privacy</a>
+            <a href="#top" class="font-label text-label-md text-on-primary/85 hover:text-accent transition-colors duration-state-change">Terms</a>
+            <a href="#top" class="font-label text-label-md text-on-primary/85 hover:text-accent transition-colors duration-state-change">Refund Policy</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuToggle && mobileMenu) {
+      menuToggle.addEventListener('click', () => {
+        const isHidden = mobileMenu.hasAttribute('hidden');
+        if (isHidden) {
+          mobileMenu.removeAttribute('hidden');
+          menuToggle.setAttribute('aria-expanded', 'true');
+        } else {
+          mobileMenu.setAttribute('hidden', '');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+  </script>
+
+
+<a href="how-it-works.html" onclick="try{localStorage.setItem('theme','light')}catch(e){}" aria-label="Switch to light theme" style="position:fixed;right:16px;bottom:16px;z-index:9999;width:52px;height:52px;border-radius:50%;background:#F2A541;color:#134E4A;font-size:24px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.3);text-decoration:none">☀</a>
+</body></html>

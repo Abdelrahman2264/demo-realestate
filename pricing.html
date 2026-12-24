@@ -1,0 +1,437 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+<meta name="robots" content="noindex">
+<script>(function(){var s;try{s=localStorage.getItem('theme')}catch(e){}if(s&&s!=='light')location.replace('pricing-dark.html'+location.hash)})()</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plans &amp; Pricing — ClearLine</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-teal': '#134E4A',
+        'warm-amber': '#F2A541',
+        'soft-cream': '#FAF7F0',
+        'primary': '#134E4A',
+        'on-primary': '#FAF7F0',
+        'primary-deep': '#003734',
+        'primary-muted': '#316763',
+        'primary-tint': '#EAF3F0',
+        'accent': '#F2A541',
+        'on-accent': '#134E4A',
+        'accent-hover': '#E79B38',
+        'accent-soft': '#FFEEDF',
+        'surface': '#FAF7F0',
+        'on-surface': '#134E4A',
+        'on-surface-variant': '#316763',
+        'surface-bright': '#FEFCF9',
+        'surface-container-low': '#F3F0EA',
+        'surface-container': '#E5E2DB',
+        'outline': '#899391',
+        'outline-variant': '#C9C6C0',
+        'error': '#BA1A1A',
+        'on-error': '#FAF7F0',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['38px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['19px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['19px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '240ms',
+        'accordion-toggle': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'accordion-toggle': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'accordion-toggle': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    summary::-webkit-details-marker { display: none; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent-soft selection:text-on-surface">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- HEADER (Verbatim Shell) -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between gap-3 lg:gap-6">
+        <a href="index.html" class="inline-flex items-center gap-2.5 sm:gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md shrink-0">
+          <span class="inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-primary text-on-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M3 12h2.5l2-5.5 3 11 3-9 2.5 5.5 2-2h3" stroke="#F2A541" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface tracking-tight">ClearLine</span>
+        </a>
+
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-5 xl:gap-6">
+          <a href="index.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Home</a>
+          <a href="services.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Services</a>
+          <a href="how-it-works.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">How It Works</a>
+          <a href="pricing.html" aria-current="page" data-design-text-token="label-md" class="font-label text-label-md text-primary font-semibold underline decoration-accent decoration-2 underline-offset-8">Pricing</a>
+          <a href="industries.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Industries</a>
+          <a href="about.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">About</a>
+          <a href="faq.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">FAQ</a>
+          <a href="contact.html" data-design-text-token="label-md" class="font-label text-label-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <a href="contact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center rounded-full bg-accent text-on-accent hover:bg-accent-hover px-4 sm:px-5 py-2 sm:py-2.5 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span data-design-text-token="label-md" class="font-label text-label-md">Book a call</span>
+          </a>
+
+          <button id="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline-variant text-on-surface hover:bg-surface-container-low transition-colors duration-state-change">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="lg:hidden border-t border-outline-variant/60 bg-surface-bright px-6 py-4 flex flex-col gap-3" hidden>
+        <a href="index.html" class="font-label text-label-lg text-on-surface py-1">Home</a>
+        <a href="services.html" class="font-label text-label-lg text-on-surface py-1">Services</a>
+        <a href="how-it-works.html" class="font-label text-label-lg text-on-surface py-1">How It Works</a>
+        <a href="pricing.html" aria-current="page" class="font-label text-label-lg text-primary font-semibold border-l-2 border-accent pl-3 py-1">Pricing</a>
+        <a href="industries.html" class="font-label text-label-lg text-on-surface py-1">Industries</a>
+        <a href="about.html" class="font-label text-label-lg text-on-surface py-1">About</a>
+        <a href="faq.html" class="font-label text-label-lg text-on-surface py-1">FAQ</a>
+        <a href="contact.html" class="font-label text-label-lg text-on-surface py-1">Contact</a>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- HERO -->
+      <section class="max-w-7xl mx-auto px-6 py-12 md:py-20">
+        <div class="max-w-3xl flex flex-col gap-6">
+          <div class="inline-flex items-center gap-2.5 self-start rounded-full bg-primary-tint border border-outline-variant px-4 py-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-accent"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Transparent Plans</span>
+          </div>
+
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+            Simple hourly seats that scale with your deal flow.
+          </h1>
+
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose">
+            Month-to-month flexibility with zero setup fees. Start with one dedicated caller or spin up a full acquisitions pod with a closer.
+          </p>
+        </div>
+      </section>
+
+      <!-- PRICING CARDS (DARK TEAL SECTION) -->
+      <section class="bg-primary text-on-primary py-16 md:py-20">
+        <div class="max-w-7xl mx-auto px-6">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 items-stretch">
+            <!-- 1 Caller -->
+            <article class="rounded-xl bg-primary-deep border border-on-primary/20 p-8 flex flex-col justify-between gap-6 h-full">
+              <div class="flex flex-col gap-3">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-accent">Solo Seat</span>
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-primary">1 Dedicated Caller</h2>
+                <div class="flex items-center gap-2 pt-2">
+                  <span class="font-headline text-headline-lg text-on-primary tabular-nums">$12</span>
+                  <span class="font-mono text-mono-md text-on-primary/80">/hour</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/85">
+                  Full-time (160 hrs/mo) dedicated caller, daily QA audits, and direct CRM delivery.
+                </p>
+              </div>
+              <a href="contact.html" class="w-full inline-flex items-center justify-center rounded-full bg-accent text-on-accent hover:bg-accent-hover px-6 py-3 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Choose Solo Seat</span>
+              </a>
+            </article>
+
+            <!-- Team -->
+            <article class="rounded-xl bg-surface-bright text-on-surface border-2 border-accent p-8 flex flex-col justify-between gap-6 h-full">
+              <div class="flex flex-col gap-3">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">3+ Callers</span>
+                  <span class="rounded-full bg-accent text-on-accent px-3 py-1 font-label text-label-sm">Most popular</span>
+                </div>
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Growth Pod</h2>
+                <div class="flex items-center gap-2 pt-2">
+                  <span class="font-headline text-headline-lg text-on-surface tabular-nums">$10</span>
+                  <span class="font-mono text-mono-md text-on-surface-variant">/hour per caller</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                  Three or more dedicated callers, shared team lead, weekly script calibration, and priority QA.
+                </p>
+              </div>
+              <a href="contact.html" class="w-full inline-flex items-center justify-center rounded-full bg-accent text-on-accent hover:bg-accent-hover px-6 py-3 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Choose Growth Pod</span>
+              </a>
+            </article>
+
+            <!-- Closer -->
+            <article class="rounded-xl bg-primary-deep border border-on-primary/20 p-8 flex flex-col justify-between gap-6 h-full">
+              <div class="flex flex-col gap-3">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-accent">Acquisitions</span>
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-primary">Acquisition Closer</h2>
+                <div class="flex items-center gap-2 pt-2">
+                  <span class="font-headline text-headline-lg text-on-primary tabular-nums">$18</span>
+                  <span class="font-mono text-mono-md text-on-primary/80">/hour</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/85">
+                  Seasoned closer to run comps, follow up on warm leads, negotiate offers, and send contracts.
+                </p>
+              </div>
+              <a href="contact.html" class="w-full inline-flex items-center justify-center rounded-full bg-accent text-on-accent hover:bg-accent-hover px-6 py-3 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Add a Closer</span>
+              </a>
+            </article>
+          </div>
+
+          <!-- Add-ons -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <article class="rounded-xl bg-primary-deep border border-on-primary/20 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary">Multi-line Cloud Dialer</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/80 mt-1">Up to 10 lines, local presence caller IDs, and automatic recording.</p>
+              </div>
+              <div class="shrink-0 sm:text-right">
+                <span class="font-headline text-headline-md text-accent tabular-nums">$149</span>
+                <span class="font-mono text-mono-md text-on-primary/80">/month</span>
+              </div>
+            </article>
+
+            <article class="rounded-xl bg-primary-deep border border-on-primary/20 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-primary">Optional Data &amp; Skip Tracing</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/80 mt-1">Targeted county pulls, DNC-scrubbed, verified mobile &amp; landline numbers.</p>
+              </div>
+              <div class="shrink-0 sm:text-right">
+                <span class="font-headline text-headline-md text-accent tabular-nums">$0.09</span>
+                <span class="font-mono text-mono-md text-on-primary/80">/record</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPARISON TABLE -->
+      <section class="max-w-7xl mx-auto px-6 py-16 md:py-20">
+        <div class="max-w-2xl mb-10">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+            Compare what is included in every plan.
+          </h2>
+        </div>
+
+        <div class="rounded-xl bg-surface-bright border border-outline-variant overflow-x-auto shadow-sm">
+          <table class="w-full text-left border-collapse min-w-[640px]">
+            <thead>
+              <tr class="border-b border-outline-variant bg-surface-container-low">
+                <th class="p-5 font-headline text-title-md text-on-surface">Feature</th>
+                <th class="p-5 font-headline text-title-md text-on-surface">Solo Seat ($12/hr)</th>
+                <th class="p-5 font-headline text-title-md text-on-surface">Growth Pod ($10/hr)</th>
+                <th class="p-5 font-headline text-title-md text-on-surface">Closer Add-on ($18/hr)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline-variant/70 font-body text-body-md text-on-surface-variant">
+              <tr>
+                <td class="p-5 font-medium text-on-surface">Dedicated full-time rep</td>
+                <td class="p-5">1 caller</td>
+                <td class="p-5">3+ callers</td>
+                <td class="p-5">1 acquisitions closer</td>
+              </tr>
+              <tr>
+                <td class="p-5 font-medium text-on-surface">Daily QA &amp; call recordings</td>
+                <td class="p-5">Included</td>
+                <td class="p-5">Priority QA + team lead</td>
+                <td class="p-5">Deal review coaching</td>
+              </tr>
+              <tr>
+                <td class="p-5 font-medium text-on-surface">CRM webhook integration</td>
+                <td class="p-5">Included</td>
+                <td class="p-5">Included</td>
+                <td class="p-5">Full pipeline management</td>
+              </tr>
+              <tr>
+                <td class="p-5 font-medium text-on-surface">48-hour replacement guarantee</td>
+                <td class="p-5">Included</td>
+                <td class="p-5">Included</td>
+                <td class="p-5">Included</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SOUND-WAVE DIVIDER -->
+      <div class="max-w-7xl mx-auto px-6" aria-hidden="true">
+        <svg class="w-full h-8" viewBox="0 0 1200 32" fill="none" preserveAspectRatio="none">
+          <path d="M0 16 H460 L472 6 L484 26 L496 10 L508 22 L520 16 H560 L570 4 L580 28 L590 8 L600 24 L610 12 L620 20 L630 16 H680 L692 9 L704 23 L716 16 H1200" stroke="#134E4A" stroke-opacity="0.28" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          <path d="M560 16 L570 4 L580 28 L590 8 L600 24 L610 12 L620 20 L630 16" stroke="#F2A541" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+
+      <!-- PLAN FAQ -->
+      <section class="max-w-4xl mx-auto px-6 py-16 md:py-20">
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface mb-8">Billing &amp; plan questions</h2>
+        <div class="flex flex-col gap-3">
+          <details class="group rounded-lg bg-surface-bright border border-outline-variant p-6" open>
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Can I upgrade from 1 caller to a 3-caller Growth Pod later?</span>
+              <span class="material-symbols-outlined text-on-surface transition-transform duration-accordion-toggle group-open:rotate-180" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="pt-4 max-w-prose">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Yes. As soon as your third caller starts, all three seats automatically drop to the $10/hr team rate on your next billing cycle.
+              </p>
+            </div>
+          </details>
+
+          <details class="group rounded-lg bg-surface-bright border border-outline-variant p-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+              <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Do you charge commissions or assignment splits?</span>
+              <span class="material-symbols-outlined text-on-surface transition-transform duration-accordion-toggle group-open:rotate-180" aria-hidden="true">expand_more</span>
+            </summary>
+            <div class="pt-4 max-w-prose">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Never. You keep 100% of your wholesale fees, spreads, and closing profits.
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER (Verbatim Shell) -->
+    <footer id="contact" class="bg-primary text-on-primary border-t border-on-primary/15">
+      <div class="max-w-7xl mx-auto px-6 py-14">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-on-primary/20">
+          <div class="md:col-span-4 flex flex-col gap-4">
+            <div class="inline-flex items-center gap-3">
+              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-primary-deep border border-accent/50">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M3 12h2.5l2-5.5 3 11 3-9 2.5 5.5 2-2h3" stroke="#F2A541" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </span>
+              <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-primary">ClearLine</span>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-primary/80 max-w-sm">
+              Dedicated cold callers, skip-traced seller lists, and acquisition closers for US real estate wholesalers and investors.
+            </p>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-3">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-accent">Pages</h3>
+            <div class="grid grid-cols-2 gap-x-4 gap-y-2">
+              <a href="index.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">Home</a>
+              <a href="services.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">Services</a>
+              <a href="how-it-works.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">How It Works</a>
+              <a href="pricing.html" aria-current="page" class="font-label text-label-md text-accent font-semibold">Pricing</a>
+              <a href="industries.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">Industries</a>
+              <a href="about.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">About</a>
+              <a href="faq.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">FAQ</a>
+              <a href="contact.html" class="font-label text-label-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">Contact</a>
+            </div>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-3">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-accent">Contact</h3>
+            <a href="mailto:hello@clearlinedial.com" class="font-body text-body-md text-on-primary/90 hover:text-accent transition-colors duration-state-change">hello@clearlinedial.com</a>
+            <a href="tel:+15125550194" class="font-mono text-mono-md text-on-primary/90 hover:text-accent transition-colors duration-state-change tabular-nums">(512) 555-0194</a>
+            <span class="font-body text-body-md text-on-primary/75">Austin, TX • Mon–Fri 8am–7pm CT</span>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-3">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-accent">Connect</h3>
+            <div class="flex items-center gap-4">
+              <a href="#top" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change">LinkedIn</a>
+              <a href="#top" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change">YouTube</a>
+              <a href="#top" class="font-label text-label-lg text-on-primary/90 hover:text-accent transition-colors duration-state-change">X</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p class="font-label text-label-md text-on-primary/75">© 2026 ClearLine Outbound LLC. All rights reserved.</p>
+          <nav aria-label="Legal" class="flex flex-wrap items-center gap-6">
+            <a href="#top" class="font-label text-label-md text-on-primary/85 hover:text-accent transition-colors duration-state-change">Privacy</a>
+            <a href="#top" class="font-label text-label-md text-on-primary/85 hover:text-accent transition-colors duration-state-change">Terms</a>
+            <a href="#top" class="font-label text-label-md text-on-primary/85 hover:text-accent transition-colors duration-state-change">Refund Policy</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const menuToggle = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuToggle && mobileMenu) {
+      menuToggle.addEventListener('click', () => {
+        const isHidden = mobileMenu.hasAttribute('hidden');
+        if (isHidden) {
+          mobileMenu.removeAttribute('hidden');
+          menuToggle.setAttribute('aria-expanded', 'true');
+        } else {
+          mobileMenu.setAttribute('hidden', '');
+          menuToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+  </script>
+
+
+<a href="pricing-dark.html" onclick="try{localStorage.setItem('theme','dark')}catch(e){}" aria-label="Switch to dark theme" style="position:fixed;right:16px;bottom:16px;z-index:9999;width:52px;height:52px;border-radius:50%;background:#F2A541;color:#134E4A;font-size:24px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.3);text-decoration:none">☾</a>
+</body></html>
